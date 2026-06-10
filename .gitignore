@@ -5,8 +5,6 @@ node_modules
 dist
 
 # local env (NEVER commit your MongoDB connection string)
-.env
-.env.local
 .env*.local
 
 # vercel
@@ -19,5 +17,5 @@ yarn-error.log*
 
 # editor / os
 .DS_Store
-.vscode/*
 !.vscode/extensions.json
+config.bat
